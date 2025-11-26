@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="alunos.css">
+    <title>Alunos Deck</title>
+</head>
+<body>
+    <form class="Cadastro" id="form-cadastro">
+        <h2>Cadastro de Alunos</h2>
+        <div class="box-user">
+            <input type="text" id="nome" required>
+            <label>Nome</label>
+        </div>
+        <div class="box-user">
+            <input type="text" id="sobrenome" required>
+            <label>Sobrenome</label>
+        </div>
+        <div class="box-user">
+            <input type="number" id="media" required>
+            <label>Média do aluno</label>
+        </div>
+        <div>
+            <button class="btn" type="submit">Adicionar</button>
+        </div>
+    </form>
+    <div id="lista-alunos">
+        <h3>Lista de Alunos</h3>
+        <ul id="alunos-ul"></ul>
+        <button id="Clean" class="btn">Limpar Lista</button>
+        <button id="Clean" class="btn-one">Remover Aluno</button>
+    </div>
+
+    <script src="alunos.js"></script>
+</body>
+</html>

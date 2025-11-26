@@ -1,0 +1,2 @@
+Site da Mdn:
+https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/strong#bold_vs._strong

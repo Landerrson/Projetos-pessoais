@@ -1,0 +1,12 @@
+Formas de se declarar uam variavel em JavaScript:
+1_var:
+permite utilizar o valor da varial de qualquer lugar do código
+
+2_let:
+permite acessar o valor da varivel somente onde foi declarada (dentro ou fora de funções), caso seja 
+declarado dentro de uma função só poderá ser usada dentro da mesma, caso seja declarado fora de uma função não poderar ser usada dentro dela.
+
+3_cons:
+O valor da variavel não é alterado
+
+Cons(esta em desuso não deve ser mais usada)

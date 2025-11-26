@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="btnCSS.css">
+    <script src="btnJS.js"></script>
+    <title>Ato 1</title>
+</head>
+<body>
+    <div class="titulo">
+        <h1>interações com Botão</h1>
+    </div>
+    <div class="caixa">
+        <h2>Este botão muda a cor do texto</h2>
+        <h3>clique para mudar a cor</h3>
+        <div id="cor">sou um texto que muda de cor</div>
+        <button class="btn1" onclick="changecollor()">Click</button>
+        <button class="btn2" onclick="changecollorBack()">Voltar</button>
+    </div>
+    <div class="foto">
+        <h2>Botão de imagem</h2>
+        <h3>Revela uma Imagem</h3>
+        <div id="imagem">
+            <img id="img" src="https://cdn3.iconfinder.com/data/icons/meteocons/512/n-a-512.png" alt="imagem experimental" width="60px" height="auto">
+        </div>
+        <button class="btn1" onclick="mudarImagem()">Revelar Imagem</button>
+        <button class="btn2" onclick="ocultarImagem()">Ocultar Imagem</button>
+    </div>
+    <div class="video">
+        <h2>botão de vídeo</h2>
+        <h3>pressione para revelar um vídeo</h3>
+        <button class="btn-video" onclick="revelaVideo()">Revelar Video</button>
+        <video id="video" width="540" height="260" controls style="display:none;"> <!--O atributo "display: none" oculta a mensagem ou objeto. "display: block" revela a mensagem ou objeto-->
+            <source id="sourceVideo" src="" type="video/mp4">
+            seu navegador não suporta o formato do vídeo
+        </video>
+    </div>
+</body>
+</html>

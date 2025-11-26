@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background: #041b27;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.titulo{
+    background-color: black;
+    color: purple;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: absolute;
+    top: 50px;
+}
+
+.caixa{
+    position: absolute;
+    top: 180px;
+    left: 150px;
+    align-items: center;
+    background-color: rgb(203, 248, 160);
+    padding: 10px;      /*Distancia da borda*/
+    border-radius: 20px;    /*bordas arredondadas*/
+    width: 500px;           /*largura*/
+    display: flex;
+    flex-direction: column;     /* Coloca um embaixo do outro */
+    align-items: center;        /* Centraliza horizontalmente */
+    justify-content: center;    /* Centraliza verticalmente */
+    gap: 10px;                  /* Espaço entre os itens */
+}
+
+h1, h3, .cor, .btn {
+  margin: 10px;
+}
+.btn1{
+    padding: 10px;
+    margin: 2px;
+    width: 25%;
+    background-color: #1d8fff;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    user-select: none;
+    cursor: pointer;
+}
+
+.btn2{
+    padding: 10px;
+    margin: 2px;
+    width: 25%;
+    background-color: #a11006;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    user-select: none;
+    cursor: pointer;
+}
+.foto{
+    position: absolute;
+    top: 180px;
+    right: 150px;
+    align-items: center;    /* Centraliza horizontalmente */
+    background-color: rgb(203, 248, 160);
+    padding: 10px;
+    border-radius: 20px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;     /* Coloca um embaixo do outro */
+    justify-content: center;    /* Centraliza verticalmente */
+    gap: 10px;                  /* Espaço entre os itens */
+}
+.video{
+    position: absolute;
+    bottom: 200px;
+    left: 150px;
+    align-items: center;
+    background-color: rgb(203, 248, 160);
+    padding: 10px;
+    border-radius: 20px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;     /* Coloca um embaixo do outro */
+    align-items: center;
+    justify-content: center;    /* Centraliza verticalmente */
+    gap: 10px;       
+}
+#video{
+    position: relative;
+}
+.btn-video{
+    padding: 10px;
+    margin: 2px;
+    width: 25%;
+    background-color: #1d8fff;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    user-select: none;
+    cursor: pointer;
+}
